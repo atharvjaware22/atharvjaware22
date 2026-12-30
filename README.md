@@ -1,16 +1,32 @@
-## Hi there 👋
 
-<!--
-**atharvjaware22/atharvjaware22** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hey there! 👋 I'm Atharv
 
-Here are some ideas to get you started:
+🎓 First Year B.Tech CSE Student at DYPIU, Pune
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Passionate about technology, coding and creativity.
+
+### 🚀 Currently Learning
+- Python
+- HTML & CSS
+- JavaScript
+- Web Development
+
+### 🛠️ Languages & Tools
+- Python
+- HTML5
+- CSS3
+- JavaScript
+- Git & GitHub
+
+### 🎯 My Goals
+- Build real-world projects
+- Improve my programming skills
+- Explore AI and Web Development
+- Contribute to Open Source
+
+### 📫 Connect With Me
+- Instagram: [My Instagram](YOUR_INSTAGRAM_LINK)
+- LinkedIn: [My LinkedIn](YOUR_LINKEDIN_LINK)
+
+---
+⭐ Thanks for visiting my profile!
