@@ -1,68 +1,95 @@
-<!DOCTYPE html>
-<html>
-<head>
-    <title>My Personal Information</title>
-    <style>
-        body 
 
-        .profile {
-            text-align: center;
-        }
-        .profile img {
-            width: 150px;
-            height: 150px;
-            border-radius: 50%;
-            object-fit: cover;
-            border: 4px solid #3498db;
-        }
-        .info {
-            margin-top: 20px;
-            line-height: 1.8;
-            font-size: 17px;
-        }
-        table {
-            width: 100%;
-            border-collapse: collapse;
-            margin-top: 20px;
-        }
-        th, td {
-            border: 1px solid #999;
-            padding: 12px;
-            text-align: center;
-        }
-    </style>
-</head>
-<body>
-    <div class="container">
-    <h1>My Personal Information</h1>
-    <div class="profile">
-            <img src=""C:\Users\athar_ytsprja\Downloads\Atharv passport pic.jpeg"" alt="My Photo">
-        </div>
-        <div class="info">
-            <p><b>Name:</b> Atharv Bhika Jaware</p>
-            <p><b>Age:</b> 18 </p>
-            <p><b>College:</b> D.Y Patil Internationl University</p>
-            <p><b>Course:</b> B.Tech Computer Science and Engineering</p>
-            <p><b>Passion:</b> Coding , Designing and Content Creation</p>
-        </div>
-        <h2>My Academic Details</h2>
-        <table>
-            <tr>
-                <th>Class</th>
-                <th>Percentage</th>
-                <th>Year of Passing</th>
-            </tr>
-            <tr>
-                <td>10th</td>
-                <td>89%</td>
-                <td>2024</td>
-            </tr>
-            <tr>
-                <td>12th</td>
-                <td>67.6%</td>
-                <td>2026</td>
-            </tr>
-        </table>
-    </div>
-</body>
-</html>
+import java.util.Scanner;
+
+public class PersonalExpenseTracker {
+
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        String[] categories = new String[100];
+        double[] amounts = new double[100];
+
+        int count = 0;
+        int choice;
+        double total = 0;
+
+        do {
+            System.out.println("\n===== PERSONAL EXPENSE TRACKER =====");
+            System.out.println("1. Add Expense");
+            System.out.println("2. View Expenses");
+            System.out.println("3. Total Expenses");
+            System.out.println("4. Delete Last Expense");
+            System.out.println("5. Exit");
+            System.out.print("Enter your choice: ");
+
+            choice = sc.nextInt();
+
+            switch (choice) {
+
+                case 1:
+                    if (count < 100) {
+                        sc.nextLine();
+
+                        System.out.print("Enter expense category: ");
+                        categories[count] = sc.nextLine();
+
+                        System.out.print("Enter amount: ");
+                        amounts[count] = sc.nextDouble();
+
+                        if (amounts[count] < 0) {
+                            System.out.println("Invalid amount!");
+                            break;
+                        }
+
+                        total += amounts[count];
+                        count++;
+
+                        System.out.println("Expense added successfully!");
+                    } else {
+                        System.out.println("Expense limit reached!");
+                    }
+                    break;
+
+                case 2:
+                    System.out.println("\n----- EXPENSE DETAILS -----");
+
+                    if (count == 0) {
+                        System.out.println("No expenses recorded.");
+                    } else {
+                        for (int i = 0; i < count; i++) {
+                            System.out.println((i + 1) + ". "
+                                + categories[i] + " - Rs. "
+                                + amounts[i]);
+                        }
+                    }
+                    break;
+
+                case 3:
+                    System.out.println("Total Expenses: Rs. " + total);
+                    break;
+
+                case 4:
+                    if (count > 0) {
+                        count--;
+                        total -= amounts[count];
+
+                        System.out.println("Last expense deleted!");
+                    } else {
+                        System.out.println("No expenses to delete.");
+                    }
+                    break;
+
+                case 5:
+                    System.out.println("Thank you for using Expense Tracker!");
+                    break;
+
+                default:
+                    System.out.println("Invalid choice! Try again.");
+            }
+
+        } while (choice != 5);
+
+        sc.close();
+    }
+}
